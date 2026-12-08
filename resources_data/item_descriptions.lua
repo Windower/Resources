@@ -23462,6 +23462,7 @@ return {
     [29428] = {id=29428,en="Improves defense against physical attacks.",ja="物理防御力アップの効果。"},
     [29429] = {id=29429,en="Improves the power of magic spells.",ja="魔法攻撃力アップの効果。"},
     [29430] = {id=29430,en="Improves defense against magic spells.",ja="魔法防御力アップの効果。"},
+    [29695] = {id=29695,en="Refuse from a failed synthesis attempt.",ja="合成に失敗しました。"},
     [29699] = {id=29699,en="HP+2% AGI+5 Attack+10\nCost:2",ja="HP+2% AGI+5 攻+10\nCost:2"},
     [29700] = {id=29700,en="HP+3% DEX+5 Evasion+15\nCost:4",ja="HP+3% DEX+5 回避+15\nCost:4"},
     [29701] = {id=29701,en="DEX+5 AGI+5 DEF+20\n\"Double Attack\"+2%\nCost:6",ja="DEX+5 AGI+5 防+20 ダブルアタック+2%\nCost:6"},

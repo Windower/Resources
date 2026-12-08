@@ -23543,6 +23543,7 @@ return {
     [29428] = {id=29428,article=0,plural="pieces of celestite (Defense)"},
     [29429] = {id=29429,article=0,plural="pieces of celestite (Magic Atk.)"},
     [29430] = {id=29430,article=0,plural="pieces of celestite (Magic Def.)"},
+    [29695] = {id=29695,article=0,plural="mangled messes"},
     [29699] = {id=29699,article=0,plural="rabbit instincts I"},
     [29700] = {id=29700,article=0,plural="rabbit instincts II"},
     [29701] = {id=29701,article=0,plural="rabbit instincts III"},

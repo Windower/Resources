@@ -23543,6 +23543,7 @@ return {
     [29428] = {id=29428,en="Celestite (Defense)",ja="防御のセレスタイト",enl="piece of celestite (Defense)",jal="防御のセレスタイト",category="Maze",flags=0,stack=1,targets=0,type=32},
     [29429] = {id=29429,en="Celestite (M. Atk.)",ja="魔攻のセレスタイト",enl="piece of celestite (Magic Atk.)",jal="魔攻のセレスタイト",category="Maze",flags=0,stack=1,targets=0,type=32},
     [29430] = {id=29430,en="Celestite (M. Def.)",ja="魔防のセレスタイト",enl="piece of celestite (Magic Def.)",jal="魔防のセレスタイト",category="Maze",flags=0,stack=1,targets=0,type=32},
+    [29695] = {id=29695,en="Mangled Mess",ja="？？？",enl="mangled mess",jal="？？？",category="Maze",flags=61506,stack=1,targets=0,type=1},
     [29699] = {id=29699,en="Rabbit Ins. I",ja="ウサギの知識I",enl="rabbit instinct I",jal="ウサギの知識I",category="Instinct",cost=2,flags=6144,stack=1,targets=0,type=30},
     [29700] = {id=29700,en="Rabbit Ins. II",ja="ウサギの知識II",enl="rabbit instinct II",jal="ウサギの知識II",category="Instinct",cost=4,flags=6144,stack=1,targets=0,type=30},
     [29701] = {id=29701,en="Rabbit Ins. III",ja="ウサギの知識III",enl="rabbit instinct III",jal="ウサギの知識III",category="Instinct",cost=6,flags=6144,stack=1,targets=0,type=30},
